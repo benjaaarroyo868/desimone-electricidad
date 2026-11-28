@@ -1,1 +1,595 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#555652"><link rel="manifest" href="/manifest.json"><title>DESIMONE ELECTRICIDAD · VIGÍA</title><style>*{box-sizing:border-box}body{margin:0;background:#e8e6de;color:#333;font:15px system-ui}header{background:#555652;color:white;padding:18px;border-bottom:5px solid #358fc4;display:flex;align-items:center;gap:15px}.logo{background:white;color:#358fc4;font:bold italic 30px system-ui;padding:10px;border-radius:8px}header strong{font-size:22px}main{max-width:1150px;margin:auto;padding:16px}button,input,select{font:inherit;padding:11px;border:1px solid #ccc;border-radius:8px}button{cursor:pointer;background:white}button:disabled{opacity:.45}button.primary,.active{background:#358fc4;color:white;border-color:#358fc4}.good{color:#187442}.bad{color:#b93838}.low{color:#a66b18}.green{background:#287441;color:white;border:0}.red{color:#b93838;border-color:#b93838}.card{background:white;border-radius:12px;padding:16px;margin-bottom:12px;overflow-wrap:anywhere}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stats button{text-align:left;border:0;padding:16px}.stats strong{display:block;font-size:28px;color:#358fc4}.tools,nav,.line{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}.tools input{flex:1;min-width:180px}nav button{flex:1}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}.producthead{display:flex;gap:12px;align-items:center}.photobox{width:110px;flex:none}.photo{height:95px;background:#f4f4f1;display:grid;place-items:center;border-radius:8px;color:#777;overflow:hidden}.photo img{width:100%;height:95px;object-fit:contain}.photobox button{width:100%;font-size:12px;color:#287eaf;background:#e8f3fa;border:0;margin-top:5px}.stocktotal{text-align:center;background:#f4f4f1;padding:12px;border-radius:8px;margin:12px 0}.stocktotal strong{display:block;font-size:32px}.amount{width:75px;text-align:center}.full{width:100%;margin-top:8px}.alert{background:#fff2da;color:#895c19;padding:13px;border-radius:8px;margin:12px 0}small{color:#666}h2,h3{margin:8px 0}h3{font-size:16px}dialog{border:0;border-radius:14px;width:min(480px,94vw);padding:20px;max-height:90vh}dialog::backdrop{background:#0007}dialog label{display:block;margin:12px 0 5px}dialog input,dialog select{width:100%}details{padding:12px;background:#f4f4f1;border-radius:8px;margin:8px 0}summary{cursor:pointer;font-weight:600}footer{background:#555652;color:white;text-align:center;padding:20px}#login{max-width:380px;margin:40px auto}#msg{color:#a45e00}#msg:empty{display:none}@media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}header strong{font-size:17px}nav button{font-size:13px;padding:9px}.grid{grid-template-columns:1fr}}</style><header><div class="logo">VIGÍA</div><div style="flex:1"><strong>DESIMONE ELECTRICIDAD</strong><br>Gestión integral del taller</div><button id="exit" hidden>Salir</button></header><main><form id="login" class="card" hidden><h2>Acceso privado</h2><input id="pass" type="password" placeholder="Clave del taller" required><button class="primary">Ingresar</button></form><div id="app" hidden><nav id="nav"></nav><h2 id="heading"></h2><div id="stats" class="stats"></div><div id="alert"></div><div class="tools" id="tools"><input id="search" type="search" placeholder="Buscar nombre o código"><select id="category"><option value="">Todas las categorías</option></select><select id="filter"><option>Todos</option><option>Stock bajo</option><option>Agotados</option><option>Sin contar</option></select></div><div id="content"></div><div id="pages" class="line"></div></div><p id="msg" role="status"></p></main><dialog id="modal"></dialog><footer>© 2026 DESIMONE ELECTRICIDAD · Sistema de gestión de inventario</footer><script type="module" src="/app.js"></script></html>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#555652">
+    <link rel="manifest" href="/manifest.json">
+
+    <title>DESIMONE ELECTRICIDAD · VIGÍA</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+        :root {
+            --azul: #358fc4;
+            --fondo: #efeeea;
+            --vison: #93928d;
+            --oscuro: #555652;
+            --verde: #36765b;
+            --texto: #303b42;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--fondo);
+            color: var(--texto);
+            font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+            font-size: 15px;
+            min-height: 100vh;
+        }
+
+        header {
+            background: var(--oscuro);
+            color: white;
+            padding: 22px 30px;
+            border-bottom: 3px solid var(--azul);
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            box-shadow: 0 4px 18px #28364012;
+        }
+
+        .logo {
+            background: white;
+            color: var(--azul);
+            font-size: 30px;
+            font-weight: 800;
+            font-style: italic;
+            padding: 12px 16px;
+            border-radius: 14px;
+        }
+
+        header strong {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: .025em;
+        }
+
+        .subtitle {
+            font-size: 12px;
+            color: #deded8;
+            margin-top: 5px;
+        }
+
+        main {
+            max-width: 1440px;
+            margin: auto;
+            padding: 24px;
+            min-height: 80vh;
+        }
+
+        button, input, select {
+            font: inherit;
+            padding: 12px;
+            border: 1px solid #dedfdd;
+            border-radius: 11px;
+        }
+
+        button {
+            cursor: pointer;
+            background: white;
+            font-weight: 600;
+        }
+
+        button:disabled {
+            opacity: .45;
+            cursor: not-allowed;
+        }
+
+        button.primary, .active {
+            background: var(--azul);
+            color: white;
+            border-color: var(--azul);
+        }
+
+        button:focus-visible,
+        input:focus-visible,
+        select:focus-visible {
+            outline: 3px solid #358fc466;
+            outline-offset: 3px;
+        }
+
+        nav {
+            display: flex;
+            gap: 10px;
+            padding: 6px;
+            background: #e4e4df;
+            border-radius: 16px;
+            margin-bottom: 28px;
+        }
+
+        nav button {
+            flex: 1;
+            min-height: 44px;
+            border: 0;
+            background: transparent;
+            color: var(--oscuro);
+            font-weight: 700;
+        }
+
+        nav button.active {
+            background: var(--azul);
+            color: white;
+            box-shadow: 0 3px 9px #358fc433;
+        }
+
+        h2 {
+            font-size: 27px;
+            font-weight: 800;
+            letter-spacing: -.045em;
+            margin: 20px 0;
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 800;
+            line-height: 1.4;
+            margin: 8px 0;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #e6e7e4;
+            border-radius: 18px;
+            padding: 20px;
+            margin-bottom: 12px;
+            overflow-wrap: anywhere;
+            box-shadow: 0 3px 12px #26384409;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .stats button {
+            text-align: left;
+            background: white;
+            border: 1px solid #e6e7e4;
+            border-radius: 16px;
+            padding: 20px;
+            color: #626864;
+            box-shadow: 0 4px 15px #26384408;
+        }
+
+        .stats strong {
+            display: block;
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--azul);
+            margin-top: 8px;
+            letter-spacing: -.04em;
+        }
+
+        .tools, .line {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            align-items: center;
+            margin: 20px 0;
+        }
+
+        .tools input {
+            flex: 1;
+            min-width: 180px;
+            background: white;
+        }
+
+        .tools select {
+            background: white;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fill, minmax(300px, 1fr));
+            gap: 22px;
+        }
+
+        .grid > .card {
+            margin: 0;
+        }
+
+        .producthead {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+        }
+
+        .photobox {
+            width: 116px;
+            flex: none;
+        }
+
+        .photo {
+            height: 116px;
+            background: #f7f8f8;
+            border: 1px solid #eeede9;
+            display: grid;
+            place-items: center;
+            border-radius: 13px;
+            color: #93928d;
+            overflow: hidden;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 114px;
+            object-fit: contain;
+            transition: transform .24s ease;
+        }
+
+        .photobox button {
+            width: 100%;
+            font-size: 11px;
+            color: #287eaf;
+            background: #e8f3fa;
+            border: 0;
+            border-radius: 9px;
+            margin-top: 6px;
+        }
+
+        .stocktotal {
+            text-align: center;
+            background: #f1f5f7;
+            border: 1px solid #e5ebef;
+            color: #53646e;
+            padding: 15px;
+            border-radius: 13px;
+            margin: 14px 0;
+        }
+
+        .stocktotal strong {
+            display: block;
+            color: #293d49;
+            font-size: 36px;
+            font-weight: 800;
+        }
+
+        .good, .bad, .low {
+            display: inline-block;
+            padding: 5px 9px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 800;
+            margin: 8px 0;
+        }
+
+        .good {
+            color: #187442;
+            background: #eaf2ed;
+        }
+
+        .bad {
+            color: #b93838;
+            background: #fbe8e8;
+        }
+
+        .low {
+            color: #a66b18;
+            background: #fff0d9;
+        }
+
+        .green {
+            background: var(--verde);
+            color: white;
+            border: 0;
+        }
+
+        .red {
+            color: #b93838;
+            background: #fff5f4;
+            border-color: #eacaca;
+        }
+
+        .amount {
+            width: 75px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .full {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .alert {
+            background: #fff2da;
+            color: #895c19;
+            padding: 14px;
+            border-radius: 13px;
+            margin: 12px 0;
+        }
+
+        small {
+            color: #777d80;
+            font-size: 12px;
+        }
+
+        dialog {
+            border: 0;
+            border-radius: 22px;
+            width: min(480px, 94vw);
+            padding: 24px;
+            max-height: 90vh;
+            box-shadow: 0 20px 80px #0003;
+        }
+
+        dialog::backdrop {
+            background: #0007;
+            backdrop-filter: blur(4px);
+        }
+
+        dialog label {
+            display: block;
+            margin: 12px 0 5px;
+            font-weight: 600;
+        }
+
+        dialog input, dialog select {
+            width: 100%;
+        }
+
+        details {
+            padding: 14px;
+            background: #f4f4f1;
+            border-radius: 12px;
+            margin: 8px 0;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        footer {
+            background: var(--oscuro);
+            color: white;
+            text-align: center;
+            padding: 24px;
+            font-size: 12px;
+            letter-spacing: .02em;
+        }
+
+        #login {
+            max-width: 380px;
+            margin: 60px auto;
+            padding: 28px;
+        }
+
+        #login input {
+            width: 100%;
+            margin: 10px 0;
+        }
+
+        #login button {
+            width: 100%;
+        }
+
+        #msg {
+            color: #a45e00;
+        }
+
+        #msg:empty {
+            display: none;
+        }
+
+        /* ANIMACIONES PARA COMPUTADORA */
+
+        @media (hover: hover)
+        and (pointer: fine)
+        and (prefers-reduced-motion: no-preference) {
+
+            .grid > .card,
+            .stats button,
+            button {
+                transition:
+                    transform .2s ease,
+                    box-shadow .2s ease,
+                    background-color .2s ease,
+                    border-color .2s ease;
+            }
+
+            .grid > .card:hover {
+                position: relative;
+                z-index: 2;
+                transform: translateY(-4px) scale(1.025);
+                box-shadow: 0 12px 30px #26384420;
+                border-color: #b5d4e5;
+            }
+
+            .stats button:hover {
+                transform: translateY(-3px) scale(1.025);
+                box-shadow: 0 8px 22px #26384418;
+            }
+
+            button:not(:disabled):hover {
+                transform: translateY(-2px) scale(1.025);
+                box-shadow: 0 4px 12px #26384419;
+                filter: brightness(1.03);
+            }
+
+            button:not(:disabled):active {
+                transform: scale(.98);
+            }
+
+            .photo:hover img {
+                transform: scale(1.07);
+            }
+        }
+
+        /* ADAPTACIÓN PARA CELULARES Y TABLETS */
+
+        @media (max-width: 600px) {
+
+            main {
+                padding: 14px;
+            }
+
+            header {
+                padding: 16px;
+                gap: 12px;
+            }
+
+            header strong {
+                font-size: 17px;
+            }
+
+            header .logo {
+                font-size: 23px;
+                padding: 9px;
+            }
+
+            h2 {
+                font-size: 23px;
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+
+            .stats button {
+                padding: 14px;
+            }
+
+            .stats strong {
+                font-size: 26px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .card {
+                padding: 16px;
+            }
+
+            nav {
+                gap: 4px;
+                margin-bottom: 18px;
+            }
+
+            nav button {
+                font-size: 12px;
+                padding: 9px 5px;
+            }
+
+            .tools select {
+                flex: 1;
+                min-width: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">VIGÍA</div>
+
+        <div style="flex: 1">
+            <strong>DESIMONE ELECTRICIDAD</strong>
+
+            <div class="subtitle">
+                Gestión integral del taller
+            </div>
+        </div>
+
+        <button id="exit" hidden>
+            Salir
+        </button>
+    </header>
+
+    <main>
+
+        <form id="login" class="card" hidden>
+
+            <h2>Acceso privado</h2>
+
+            <input
+                id="pass"
+                type="password"
+                placeholder="Clave del taller"
+                required
+            >
+
+            <button class="primary">
+                Ingresar
+            </button>
+
+        </form>
+
+        <div id="app" hidden>
+
+            <nav id="nav"></nav>
+
+            <h2 id="heading"></h2>
+
+            <div id="stats" class="stats"></div>
+
+            <div id="alert"></div>
+
+            <div class="tools" id="tools">
+
+                <input
+                    id="search"
+                    type="search"
+                    placeholder="Buscar nombre o código..."
+                >
+
+                <select id="category">
+                    <option value="">
+                        Todas las categorías
+                    </option>
+                </select>
+
+                <select id="filter">
+                    <option>Todos</option>
+                    <option>Stock bajo</option>
+                    <option>Agotados</option>
+                    <option>Sin contar</option>
+                </select>
+
+            </div>
+
+            <div id="content"></div>
+
+            <div id="pages" class="line"></div>
+
+        </div>
+
+        <p id="msg" role="status"></p>
+
+    </main>
+
+    <dialog id="modal"></dialog>
+
+    <footer>
+        © 2026 DESIMONE ELECTRICIDAD
+        · Sistema de gestión de inventario
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+
+</body>
+</html>
