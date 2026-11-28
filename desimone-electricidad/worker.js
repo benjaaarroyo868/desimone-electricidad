@@ -347,6 +347,4 @@ export default {
             return json({ error: 'Error del servidor' }, 500);
         }
     }
-};b.qty)||b.qty<0||b.qty>1)return json({error:'Referencia inválida'},400);if(b.qty===0)await db.prepare('DELETE FROM cart WHERE id=?').bind(b.id).run();else await db.prepare('INSERT INTO cart VALUES (?,?) ON CONFLICT(id) DO UPDATE SET qty=excluded.qty').bind(b.id,b.qty).run();}
-else return json({error:'No encontrado'},404);return json({ok:true});
-}catch(e){return json({error:'Error del servidor'},500)}}};
+};
