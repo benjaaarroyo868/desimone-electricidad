@@ -25,31 +25,6 @@ export default {
                 req.headers.get('Origin') !== u.origin)
                 return json({ error: 'Origen inválido' }, 403);
 
-            if (p === '/api/login' && req.method === 'POST') {
-                const b = await req.json();
-
-                if (!env.PASSWORD || b.password !== env.PASSWORD)
-                    return json({ error: 'Clave incorrecta' }, 401);
-
-                const token = crypto.randomUUID() + crypto.randomUUID();
-
-                await db.prepare(
-                    'INSERT INTO sessions VALUES (?,?)'
-                ).bind(token, Date.now() + 30 * 86400000).run();
-
-                return json({ ok: true }, 200, {
-                    'Set-Cookie': `session=${token}; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=2592000`
-                });
-            }
-
-            const token = req.headers.get('Cookie')
-                ?.match(/(?:^|; )session=([^;]+)/)?.[1] || '';
-
-            if (!await db.prepare(
-                'SELECT token FROM sessions WHERE token=? AND expires>?'
-            ).bind(token, Date.now()).first())
-                return json({ error: 'Iniciar sesión' }, 401);
-
             if (p === '/api/state' && req.method === 'GET') {
                 const [s, c, o] = await db.batch([
                     db.prepare('SELECT * FROM stock'),
@@ -80,16 +55,6 @@ export default {
                 return json({ error: 'Método inválido' }, 405);
 
             const b = await req.json();
-
-            if (p === '/api/logout') {
-                await db.prepare(
-                    'DELETE FROM sessions WHERE token=?'
-                ).bind(token).run();
-
-                return json({ ok: true }, 200, {
-                    'Set-Cookie': 'session=; Path=/; Max-Age=0; Secure; HttpOnly; SameSite=Strict'
-                });
-            }
 
             if (p === '/api/order') {
                 if (!Array.isArray(b.items) ||
