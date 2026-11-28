@@ -18,5 +18,230 @@ if(!cat){$('content').innerHTML='<div class="grid">'+categories().map(c=>`<butto
 const menu=sectionMenu(list,cat);html+=menu.html;list=menu.list;if(!list.length){$('content').innerHTML=html;return;}}
 page=Math.min(page,Math.max(0,Math.ceil(list.length/24)-1));if(products)html+=btn('+ Agregar producto','new','','primary full');html+='<div class="grid">'+list.slice(page*24,page*24+24).map(p=>{const n=stock(p.id).qty;return `<article class="card"><div class="producthead"><div class="photobox">${photo(p)}${btn(stock(p.id).photo?'Cambiar imagen':'Agregar imagen','photo',p.id)}</div><div><small>${esc(p.category)}</small><h3>${esc(p.name)}</h3><small>Código: ${esc(p.code||'Sin código en PDF')}<br>${esc(p.section||'')}</small><p class="${n===0?'bad':low(p)?'low':'good'}">${n==null?'Sin contar':n===0?'AGOTADO':low(p)?'HAY QUE PEDIR':'Disponible'}</p></div></div>${inv?`<div class="stocktotal">Stock total disponible<strong>${n??'—'}</strong>Unidades</div><div class="line">Cantidad ${btn('−','dec')}<input class="amount" type="number" min="0" value="1">${btn('+','inc')}</div>${n==null?btn('Registrar conteo inicial','set',p.id,'green full'):btn('+ Agregar stock','plus',p.id,'green')+' '+btn('− Quitar stock','minus',p.id,'red',n===0)}${btn(cart(p.id)?'✓ Agregado al carrito':'Agregar al carrito','cart',p.id,'primary full',cart(p.id))}`:''}</article>`}).join('')+'</div>';$('pages').innerHTML=btn('Anterior','prev','','',page===0)+` Página ${page+1} · ${list.length} resultados `+btn('Siguiente','next','','',(page+1)*24>=list.length)}else if(tab==='Carrito'){html=data.cart.map(x=>{const p=prod(x.id);return p?`<div class="card producthead"><div class="photobox">${photo(p)}</div><div style="flex:1"><strong>${esc(p.name)}</strong><p>${esc(p.code)} · Stock: ${stock(p.id).qty??'Sin contar'}</p></div>${btn('Quitar','remove',p.id,'red')}</div>`:''}).join('')||'<div class="card">El carrito está vacío</div>';html+=`<div class="card">${btn('Copiar referencias','copy','','full')}<a href="https://web.colvennet.com/pedidos" target="_blank" rel="noopener"><button class="primary full">Ir a ColvenNet ↗</button></a><p>Las cantidades se deciden en ColvenNet.</p></div>`}else{const rows=await api('history');const groups=Map.groupBy?Map.groupBy(rows,r=>r.delta>0?'Entradas':r.client||'Sin cliente (anterior)'):rows.reduce((m,r)=>{let k=r.delta>0?'Entradas':r.client||'Sin cliente (anterior)';m.set(k,[...(m.get(k)||[]),r]);return m},new Map());html=[...groups].map(([c,rs])=>`<div class="card"><details><summary>${esc(c)} · ${rs.length} movimientos</summary>${[...rs.reduce((m,r)=>{let k=r.truck?`${r.truck_type} ${r.truck}`:'Materiales retirados / ingresados';m.set(k,[...(m.get(k)||[]),r]);return m},new Map())].map(([t,rr])=>`<details><summary>${esc(t)}</summary>${[...rr.reduce((m,r)=>{let k=JSON.stringify([r.product,Math.sign(r.delta),r.responsible,r.reason,r.at.slice(0,13)]);m.set(k,[...(m.get(k)||[]),r]);return m},new Map()).values()].map(g=>`<details><summary>${esc(prod(g[0].product)?.name||g[0].product)} · ${g.reduce((a,r)=>a+r.delta,0)} unidades</summary><small>${esc(g[0].responsible)} · ${esc(g[0].reason)}</small>${g.map(r=>`<p>${esc(r.at)} UTC · ${r.delta}</p>`).join('')}</details>`).join('')}</details>`).join('')}</details></div>`).join('')||'<div class="card">Sin movimientos</div>'}$('content').innerHTML=html}
 function withdrawal(id,n){modal(`<h2>Retirar ${n} unidades</h2><form id="withdraw"><label>¿Quién retira?</label><select id="who" required><option value="">Seleccionar</option>${['Benjamín','Cristian','Norberto'].map(x=>`<option>${x}</option>`)}</select><label>Motivo</label><select id="reason" required><option value="">Seleccionar</option><option>Venta consumidor final</option><option>Cuenta corriente</option><option>Camión del taller</option></select><div id="dest"></div><button class="red full">Confirmar retiro</button></form>`);const dest=()=>{let r=$('reason').value;$('dest').innerHTML=!r||r==='Camión del taller'?'':r==='Cuenta corriente'?`<label>Titular</label><select id="client" required><option value="">Seleccionar</option>${data.accounts.map(a=>`<option value="${esc(a.name)}">${esc(a.name)} · ${esc(a.type)}</option>`).join('')}</select><button type="button" id="newaccount" class="full">Agregar cliente a cuenta corriente</button><div id="truckfields"></div>`:`<label>Cliente</label><input id="client" required><div id="truckfields"></div>`;const fields=()=>{if(!$('truckfields'))return;const personal=r==='Cuenta corriente'&&data.accounts.find(a=>a.name===$('client').value)?.type==='Particular';$('truckfields').innerHTML=personal?'':`<label>Identificación</label><select id="trucktype"><option>Número de camión</option><option>Patente</option></select><input id="truck" required placeholder="027 o patente">`};if($('client'))$('client').onchange=fields;fields();if($('newaccount'))$('newaccount').onclick=()=>{const name=prompt('Nombre del titular');if(!name)return;const type=confirm('¿Es una empresa? Aceptar = empresa, Cancelar = particular / chofer')?'Empresa':'Particular';run(async()=>{await api('account',{name,type});data=await api('state');dest();$('client').value=name.trim();fields()})()}};$('reason').onchange=dest;$('withdraw').onsubmit=run(async()=>{await api('delta',{id,delta:-n,responsible:$('who').value,reason:$('reason').value,client:$('client')?.value,truck:$('truck')?.value,truck_type:$('trucktype')?.value});$('modal').close();tab='Historial';await load()})}
-function imageEditor(id){modal(`<h2>Fotografía del producto</h2><p>${esc(prod(id).name)}</p><label>Sacar fotografía o elegir imagen</label><input type="file" id="file" accept="image/*"><label>Cámara frontal (opcional)</label><input type="file" id="front" accept="image/*" capture="user"><img id="preview" style="width:100%;max-height:240px;object-fit:contain"><button id="savephoto" class="green full" disabled>Guardar imagen</button><p><small>El recorte automático de fondo todavía no está disponible. Podés elegir una foto ya recortada.</small></p>`);let value;const read=async e=>{const f=e.target.files[0];if(!f)return;const img=new Image();const url=URL.createObjectURL(f);try{img.src=url;await img.decode();const c=document.createElement('canvas'),scale=Math.min(1,600/Math.max(img.width,img.height));c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);c.getContext('2d').drawImage(img,0,0,c.width,c.height);value=c.toDataURL('image/jpeg',.72);$('preview').src=value;$('savephoto').disabled=false}finally{URL.revokeObjectURL(url)}};$('file').onchange=read;$('front').onchange=read;$('savephoto').onclick=run(async()=>{await api('photo',{id,photo:value});$('modal').close();await load()})}
+
+let backgroundModule;
+
+async function quitarFondo(blob) {
+    if (!backgroundModule) {
+        backgroundModule = import(
+            'https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm'
+        ).catch(error => {
+            backgroundModule = null;
+            throw error;
+        });
+    }
+
+    const { removeBackground } = await backgroundModule;
+
+    return await removeBackground(blob, {
+        model: 'isnet_quint8',
+        output: {
+            format: 'image/png'
+        }
+    });
+}
+
+async function prepararImagen(blob, formato = 'image/webp') {
+    const url = URL.createObjectURL(blob);
+
+    try {
+        const img = new Image();
+        img.src = url;
+        await img.decode();
+
+        const canvas = document.createElement('canvas');
+
+        let size = 600;
+
+        while (size >= 100) {
+            const scale = Math.min(
+                1,
+                size / Math.max(img.width, img.height)
+            );
+
+            canvas.width = Math.max(
+                1, Math.round(img.width * scale)
+            );
+
+            canvas.height = Math.max(
+                1, Math.round(img.height * scale)
+            );
+
+            const ctx = canvas.getContext('2d');
+
+            ctx.clearRect(
+                0, 0, canvas.width, canvas.height
+            );
+
+            ctx.drawImage(
+                img, 0, 0, canvas.width, canvas.height
+            );
+
+            const result = canvas.toDataURL(
+                formato, 0.85
+            );
+
+            if (result.length <= 490000) {
+                return result;
+            }
+
+            size = Math.floor(size * 0.8);
+        }
+
+        throw new Error('La imagen es demasiado grande');
+
+    } finally {
+        URL.revokeObjectURL(url);
+    }
+}
+
+function imageEditor(id) {
+
+    modal(`
+        <h2>Fotografía del producto</h2>
+
+        <p>${esc(prod(id).name)}</p>
+
+        <label>Cámara trasera</label>
+        <input type="file"
+               id="rear"
+               accept="image/*"
+               capture="environment">
+
+        <label>Cámara frontal</label>
+        <input type="file"
+               id="front"
+               accept="image/*"
+               capture="user">
+
+        <label>Elegir desde la galería</label>
+        <input type="file"
+               id="file"
+               accept="image/*">
+
+        <p id="photoStatus"
+           style="text-align:center;
+                  color:#358fc4;
+                  font-weight:700">
+            Seleccioná una fotografía
+        </p>
+
+        <img id="preview"
+             style="width:100%;
+                    max-height:240px;
+                    object-fit:contain;
+                    border-radius:14px;">
+
+        <button id="savephoto"
+                class="green full"
+                disabled>
+            Guardar imagen
+        </button>
+    `);
+
+    let value = null;
+    let processing = false;
+
+    const preview = $('preview');
+    const status = $('photoStatus');
+    const save = $('savephoto');
+    const inputs = [
+        $('rear'),
+        $('front'),
+        $('file')
+    ];
+
+    const read = async e => {
+
+        const file = e.target.files[0];
+
+        if (!file || processing) return;
+
+        processing = true;
+        value = null;
+        save.disabled = true;
+
+        inputs.forEach(input => {
+            input.disabled = true;
+        });
+
+        try {
+
+            status.textContent =
+                'Preparando fotografía...';
+
+            const original = await prepararImagen(file);
+
+            preview.src = original;
+
+            status.textContent =
+                'Eliminando fondo automáticamente...';
+
+            try {
+
+                const blob = await fetch(original)
+                    .then(response => response.blob());
+
+                const resultado = await quitarFondo(blob);
+
+                value = await prepararImagen(resultado);
+
+                preview.src = value;
+
+                status.textContent =
+                    '✓ Fondo eliminado correctamente';
+
+                status.style.color = '#36765b';
+
+            } catch (error) {
+
+                console.error(error);
+
+                value = original;
+
+                status.textContent =
+                    'No se pudo quitar el fondo. Se conserva la imagen original.';
+
+                status.style.color = '#a66b18';
+            }
+
+            save.disabled = false;
+
+        } catch (error) {
+
+            status.textContent =
+                'Error al procesar la fotografía';
+
+            status.style.color = '#b93838';
+
+            console.error(error);
+
+        } finally {
+
+            processing = false;
+
+            inputs.forEach(input => {
+                input.disabled = false;
+            });
+        }
+    };
+
+    inputs.forEach(input => {
+        input.onchange = read;
+    });
+
+    save.onclick = run(async () => {
+
+        if (!value || processing) return;
+
+        await api('photo', {
+            id,
+            photo: value
+        });
+
+        $('modal').close();
+
+        await load();
+    });
+}
 $('login').onsubmit=run(async()=>{await api('login',{password:$('pass').value});$('pass').value='';await load()});$('exit').onclick=run(async()=>{await api('logout',{});location.reload()});for(const id of ['search','category','filter'])$(id).oninput=()=>{page=0;if(id==='category')folder=[];render()};document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,id=b.dataset.id;const input=b.closest('article')?.querySelector('.amount');if(a==='inc'||a==='dec'){input.value=Math.max(0,Number(input.value)+(a==='inc'?1:-1));return}run(async()=>{if(a==='categoryopen'||a==='categoryhome'){ $('category').value=a==='categoryopen'?id:'';folder=[];page=0;await render();return;}if(a==='folder'||a==='folderback'){folder=a==='folder'?[...folder,id]:folder.slice(0,Number(id));page=0;await render();return;}if(a==='tab'){folder=[];tab=id;page=0;$('search').value='';$('filter').value='Todos';await render();return}if(a==='filter'){$('filter').value=id;page=0;await render();return}if(a==='prev'||a==='next'){page+=a==='prev'?-1:1;await render();return}if(a==='copy'){await navigator.clipboard.writeText(data.cart.map(x=>`${prod(x.id)?.code||'SIN CÓDIGO'} | ${prod(x.id)?.name}`).join('\n'));return}if(a==='photo'){imageEditor(id);return}if(a==='new'){modal(`<h2>Agregar producto</h2><form id="newform"><label>Nombre original</label><input id="name" required><label>Código</label><input id="code" required><label>Categoría</label><select id="cat">${categories().map(c=>`<option>${esc(c)}</option>`).join('')}</select><label>Stock inicial (opcional)</label><input id="initial" type="number" min="0"><button class="green full">Guardar producto</button></form>`);$('newform').onsubmit=run(async()=>{const p=await api('product',{name:$('name').value,code:$('code').value,category:$('cat').value});if($('initial').value!=='')await api('stock',{id:p.id,qty:Number($('initial').value)});$('modal').close();await load();imageEditor(p.id)});return}if(a==='cart'||a==='remove')await api('cart',{id,qty:a==='cart'?1:0});else{const n=Number(input.value);if(!Number.isSafeInteger(n)||n<0||(a!=='set'&&n===0))throw Error('Cantidad inválida');if(a==='minus'){if(n>stock(id).qty)throw Error('Stock insuficiente');withdrawal(id,n);return}await api(a==='set'?'stock':'delta',a==='set'?{id,qty:n}:{id,delta:n})}await load()})()});load().catch(e=>{$('login').hidden=false;if(e.message!=='Iniciar sesión')$('msg').textContent=e.message});setInterval(()=>{if(data&&!busy&&!$('modal').open&&!document.hidden&&tab!=='Historial'&&!document.activeElement?.matches('input,select'))load().catch(()=>{})},30000);
