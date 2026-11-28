@@ -1,0 +1,11 @@
+name = "desimone-electricidad"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+[[d1_databases]]
+binding = "DB"
+database_name = "desimone-electricidad"
+database_id = "REEMPLAZAR_ID"
