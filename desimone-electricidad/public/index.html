@@ -520,7 +520,13 @@
 @media(max-width:600px){.custom-select,.custom-select[data-for="filter"]{flex:1 1 100%; min-width:0;}}
 @media(prefers-reduced-motion:reduce){.custom-select *{transition:none!important; transform:none!important;}}
 
-    </style>
+    
+.dialog-select {width:100%;max-width:100%;min-width:0;}
+.dialog-select .custom-options {position:relative;top:auto;left:auto;right:auto;max-height:0;padding:0;border-width:0;overflow:hidden;transition:max-height .22s,opacity .18s,transform .18s,visibility .18s;}
+.dialog-select.open .custom-options {max-height:230px;overflow:auto;padding:7px;border-width:1px;margin-top:6px;}
+dialog {scrollbar-width:thin;scrollbar-color:#c8d4da transparent;}
+.dialog-select select {width:1px!important;height:1px!important;}
+</style>
 </head>
 
 <body>
@@ -614,10 +620,12 @@
 (() => {
  const folder = '<svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7V5a2 2 0 0 1 2-2h5l3 3h6a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>';
  const filter = '<svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 6h18M6 12h12M10 18h4"/></svg>';
- const controls=[];
- for(const id of ['category','filter']) {
-  const select=document.getElementById(id); if(!select) continue;
-  const wrap=document.createElement('div'); wrap.className='custom-select'; wrap.dataset.for=id;
+ let serial=0; const controls=[];
+ function enhance(select) {
+  if(!select || select.closest('.custom-select')) return;
+  const id=select.id || ('select-'+(++serial));
+  const inDialog=!!select.closest('dialog');
+  const wrap=document.createElement('div'); wrap.className='custom-select'; wrap.dataset.for=id; if(inDialog)wrap.classList.add('dialog-select');
   select.before(wrap); wrap.append(select); select.tabIndex=-1; select.setAttribute('aria-hidden','true');
   const trigger=document.createElement('button'); trigger.type='button'; trigger.className='custom-trigger'; trigger.setAttribute('aria-haspopup','listbox'); trigger.setAttribute('aria-expanded','false'); trigger.setAttribute('aria-controls',id+'-options');
   trigger.innerHTML=(id==='category'?folder:filter)+'<span class="selected-label"></span><span class="menu-arrow">⌄</span>';
@@ -626,17 +634,21 @@
   let signature='';
   function sync(){const next=JSON.stringify([select.value,Array.from(select.options,o=>[o.value,o.text,o.disabled])]); if(next===signature)return; signature=next;
    trigger.querySelector('.selected-label').textContent=select.selectedOptions[0]?.text.trim()||'';
-   menu.replaceChildren(); for(const o of select.options){const b=document.createElement('button'); b.type='button'; b.className='custom-option'; b.disabled=o.disabled; b.setAttribute('role','option'); b.setAttribute('aria-selected',String(o.selected)); b.innerHTML=(id==='category'?folder:filter)+'<span class="option-label"></span><span class="checkmark"></span>'; b.querySelector('.option-label').textContent=o.text.trim(); b.querySelector('.checkmark').textContent=o.selected?'✓':''; b.onclick=()=>{select.value=o.value; select.dispatchEvent(new Event('input',{bubbles:true})); sync(); close(); trigger.focus();}; menu.append(b);}}
+   menu.replaceChildren(); for(const o of select.options){const b=document.createElement('button'); b.type='button'; b.className='custom-option'; b.disabled=o.disabled; b.setAttribute('role','option'); b.setAttribute('aria-selected',String(o.selected)); b.innerHTML=(id==='category'?folder:filter)+'<span class="option-label"></span><span class="checkmark"></span>'; b.querySelector('.option-label').textContent=o.text.trim(); b.querySelector('.checkmark').textContent=o.selected?'✓':''; b.onclick=()=>{select.value=o.value; select.dispatchEvent(new Event('input',{bubbles:true})); select.dispatchEvent(new Event('change',{bubbles:true})); sync(); close(); if(trigger.isConnected)trigger.focus();}; menu.append(b);}}
   function close(){wrap.classList.remove('open'); trigger.setAttribute('aria-expanded','false'); menu.inert=true;}
   function open(){controls.forEach(c=>c.close()); sync(); wrap.classList.add('open'); trigger.setAttribute('aria-expanded','true'); menu.inert=false; (menu.querySelector('[aria-selected="true"]')||menu.querySelector('button'))?.focus();}
+  select.addEventListener('invalid',()=>{trigger.focus();});
   trigger.onclick=()=>wrap.classList.contains('open')?close():open();
   wrap.addEventListener('keydown',e=>{if(e.key==='Escape'){close();trigger.focus();} if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();if(!wrap.classList.contains('open')){open();return;}const a=[...menu.querySelectorAll('button:not(:disabled)')];if(!a.length)return;const i=a.indexOf(document.activeElement);a[e.key==='Home'?0:e.key==='End'?a.length-1:(i+(e.key==='ArrowDown'?1:-1)+a.length)%a.length].focus();}});
   wrap.addEventListener('focusout',e=>{if(!wrap.contains(e.relatedTarget))close();});
-  document.addEventListener('pointerdown',e=>{if(!wrap.contains(e.target))close();});
-  new MutationObserver(sync).observe(select,{childList:true,subtree:true,attributes:true}); select.addEventListener('input',sync); controls.push({close,sync}); sync();
+  
+  const observer=new MutationObserver(sync); observer.observe(select,{childList:true,subtree:true,attributes:true}); select.addEventListener('input',sync); select.addEventListener('change',sync); controls.push({close,sync,wrap,observer}); sync();
  }
  // Existing app.js also changes select.value programmatically during navigation.
- setInterval(()=>controls.forEach(c=>c.sync()),150);
+ function scan(){for(let i=controls.length-1;i>=0;i--)if(!controls[i].wrap.isConnected){controls[i].observer.disconnect();controls.splice(i,1);} document.querySelectorAll('#tools select, #modal select').forEach(enhance);}
+ document.addEventListener('pointerdown',e=>controls.forEach(c=>{if(!c.wrap.contains(e.target))c.close();}));
+ new MutationObserver(scan).observe(document.getElementById('modal'),{childList:true,subtree:true});
+ scan(); setInterval(()=>controls.forEach(c=>c.sync()),150);
 })();
 </script>
     <script type="module" src="/app.js"></script>
