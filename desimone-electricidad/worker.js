@@ -234,7 +234,7 @@ export default {
                                 error: 'Titular inexistente'
                             }, 400);
 
-                        if (account?.type === 'Particular') {
+                        if (reason === 'Venta consumidor final' || account?.type === 'Particular') {
                             truck = null;
                             truckType = null;
                         } else if (
