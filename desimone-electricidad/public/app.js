@@ -7,7 +7,7 @@ const $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g
 function modal(html){$('modal').innerHTML=html+'<button class="full" id="cancel">Cancelar</button>';$('modal').showModal();$('cancel').onclick=()=>$('modal').close()}
 function run(fn){return async e=>{e?.preventDefault();if(busy)return;busy=true;try{await fn();$('msg').textContent='';}catch(e){$('msg').textContent=e.message;alert(e.message)}finally{busy=false}}}
 // Navegación por los títulos originales del catálogo Colven.
-const categoryLabel=c=>({"CALIBRADOR DE NEUMATICOS":"Repuestos neumáticos","PROTECTOR DE MOTORES":"Repuestos motor"})[c]||c;
+const categoryLabel=c=>({"CALIBRADOR DE NEUMATICOS":"Repuestos neumáticos","PROTECTOR DE MOTORES":"Repuestos motor","CLIMATIZACION":"Climatización","REPARACIONES Y CANJES":"Reparaciones y canjes","Vigía Neumáticos":"Vigía Neumáticos","Vigía Motor":"Vigía Motor"})[c]||String(c??"").toLocaleLowerCase("es").replace(/^./u,x=>x.toLocaleUpperCase("es"));
 function sectionParts(p){
   return (p.section||'').replaceAll('ACOPLADO / SEMIRREMOLQUE','ACOPLADO ⁄ SEMIRREMOLQUE').replaceAll('SEMIREMOLQUE / TRAILER','SEMIREMOLQUE ⁄ TRAILER').split(' / ').filter(Boolean).map(x=>x.replaceAll('⁄','/')).filter((x,i)=>!(i===0&&x==='REPUESTOS'&&['CALIBRADOR DE NEUMATICOS','PROTECTOR DE MOTORES'].includes(p.category)));
 }
