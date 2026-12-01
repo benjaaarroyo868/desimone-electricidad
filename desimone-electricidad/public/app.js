@@ -9,6 +9,30 @@
 :root{--texto:#292b28}body{color:#292b28}header,nav{color:#fff}#stats button,.card,button[data-a=categoryopen],button[data-a=equipmentopen],nav button{transition:background .25s ease,color .25s ease,transform .25s ease,box-shadow .25s ease}
 @media(hover:hover){#stats button:hover,button[data-a=categoryopen]:hover,button[data-a=equipmentopen]:hover,nav button:hover{background:#fff!important;color:#343633!important;transform:translateY(-3px);box-shadow:0 8px 18px #0002}#stats button:hover strong,button[data-a=equipmentopen]:hover strong,button[data-a=equipmentopen]:hover small,button[data-a=categoryopen]:hover strong,nav button:hover{color:#358fc4!important}button[data-a=equipmentopen]:hover::before{background:#e8f1f5;color:#358fc4}button[data-a=categoryopen]:hover small,#stats button:hover small{color:#343633!important}}
 #stats button:focus-visible,button[data-a=categoryopen]:focus-visible,button[data-a=equipmentopen]:focus-visible,nav button:focus-visible{outline:3px solid #358fc4;outline-offset:2px;background:white!important;color:#343633!important}#stats button:focus-visible strong,button[data-a=equipmentopen]:focus-visible strong,button[data-a=equipmentopen]:focus-visible small{color:#358fc4!important}
+
+/* Selección blanca en toda la interfaz */
+button:not(:disabled),.card,.custom-trigger{transition:background .25s ease,color .25s ease,transform .25s ease,box-shadow .25s ease}
+@media(hover:hover){
+.card:hover,button:not(:disabled):hover,.custom-trigger:hover{background:#fff!important;color:#343633!important;box-shadow:0 8px 18px #0002;}
+button:not(:disabled):hover,.custom-trigger:hover{transform:translateY(-2px)}
+.card:hover :is(h2,h3,p,small,label,span),button:not(:disabled):hover :is(h2,h3,p,small,label,span){color:#343633!important}
+.card:hover :is(strong,b),button:not(:disabled):hover :is(strong,b){color:#358fc4!important}
+.card:hover .stocktotal{background:#edf2f5;color:#343633}
+.card:hover .good{color:#28765b!important}.card:hover .low{color:#936719!important}.card:hover .bad{color:#b44444!important}
+.card:hover button:not(:hover):not(:disabled){background:#e8eff3;color:#246c98}
+.card:hover button:disabled{opacity:.5}
+}
+button:not(:disabled):focus-visible,.custom-trigger:focus-visible{background:#fff!important;color:#343633!important;outline:2px solid #358fc4;outline-offset:2px}
+button:not(:disabled):focus-visible :is(h3,small,span){color:#343633!important}
+button:not(:disabled):focus-visible strong{color:#358fc4!important}
+@media(prefers-reduced-motion:reduce){button,.card,.custom-trigger{transition:none!important;transform:none!important}}
+
+/* Todas las carpetas y subcarpetas, incluso niveles futuros */
+button.card[data-a="folder"]{transition:background .25s ease,color .25s ease,transform .25s ease,box-shadow .25s ease;cursor:pointer}
+html body #app button.card[data-a="folder"]:hover,html body #app button.card[data-a="folder"]:focus-visible{background:#fff!important;background-image:none!important;color:#343633!important;border-color:#fff!important;box-shadow:0 8px 18px #0002!important;transform:translateY(-2px)}
+html body #app button.card[data-a="folder"]:hover *,html body #app button.card[data-a="folder"]:focus-visible *{color:#343633!important}
+html body #app button.card[data-a="folder"]:hover h3,html body #app button.card[data-a="folder"]:focus-visible h3{color:#358fc4!important}
+@media(prefers-reduced-motion:reduce){html body #app button.card[data-a="folder"]{transition:none!important;transform:none!important}}
 `;document.head.appendChild(style);})();
 const normalizarBusqueda = valor => String(valor ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 const $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let folder=[];let equipmentMenu=false;const legacyEquipment=p=>['CALIBRADOR DE NEUMATICOS','PROTECTOR DE MOTORES'].includes(p.category)&&/^EQUIPOS(?:\s*\/|$)/i.test(p.section||'');const displayCatalog=()=>data.catalog.flatMap(p=>!legacyEquipment(p)?[p]:stock(p.id).qty!=null||stock(p.id).photo||data.cart.some(x=>x.id===p.id)?[{...p,category:p.category==='CALIBRADOR DE NEUMATICOS'?'Vigía Neumáticos':'Vigía Motor'}]:[]);const equipmentType=p=>p.category==='Vigía Neumáticos'?'neumaticos':p.category==='Vigía Motor'?'motor':null;const equipmentTotal=t=>displayCatalog().filter(p=>equipmentType(p)&&( !t||equipmentType(p)===t)).reduce((a,p)=>a+(stock(p.id).qty||0),0);let data,tab='Inventario',page=0,busy=false;const tabs=['Inventario','Carrito','Historial','Productos'];const api=async(p,b)=>{const r=await fetch('/api/'+p,b===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});const v=await r.json();if(!r.ok)throw Error(v.error);return v};const stock=id=>data.stock.find(x=>x.id===id)||{},prod=id=>data.catalog.find(x=>x.id===id),cart=id=>data.cart.some(x=>x.id===id),low=p=>stock(p.id).qty>0&&stock(p.id).qty<=2;const btn=(t,a,id='',cls='',disabled=false)=>`<button data-a="${a}" data-id="${esc(id)}" class="${cls}" ${disabled?'disabled':''}>${t}</button>`;const photo=p=>`<div class="photo">${(stock(p.id).photo||p.photo)?`<img src="${esc(stock(p.id).photo||p.photo)}" alt="${esc(p.name)}">`:'▧ Sin imagen'}</div>`;const categories=()=>[...new Set(displayCatalog().map(p=>p.category))];async function load(){data=await api('state');$('login').hidden=true;$('app').hidden=false;$('exit').hidden=true;if($('category').options.length===1)for(const c of categories())$('category').add(new Option(categoryLabel(c),c));await render()}
