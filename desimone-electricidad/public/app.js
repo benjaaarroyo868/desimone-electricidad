@@ -338,3 +338,10 @@ for(const id of ['search','category','filter'])$(id).oninput=()=>{equipmentMenu=
 ;(()=>{const st=document.createElement('style');st.textContent=`#modal select{appearance:auto!important;-webkit-appearance:menulist!important;position:static!important;opacity:1!important;pointer-events:auto!important;width:100%!important;height:auto!important;min-height:48px!important;padding:12px!important;color:#343633!important;background:#f4f4f1!important;font-size:16px!important}#modal select option{color:#343633;background:#fff}#modal .custom-select>.custom-trigger,#modal .custom-select>.custom-options{display:none!important}#modal .custom-select{display:block!important;width:100%!important}`;document.head.appendChild(st);})();
 
 ;(()=>{const st=document.createElement("style");st.textContent=`.hist-tabs button.hist-active,.hist-tabs button.hist-active:hover{background:#358fc4!important;color:white!important}.hist-day>summary b{text-transform:capitalize}.hist-day>summary{min-height:48px}.hist-vehicle{border:1px solid #ffffff55}.hist-day .hist-truck h3{margin:0 0 8px;color:#b5dff0}`;document.head.append(st)})();
+
+// Filtros nativos compatibles con iOS y Android.
+(()=>{
+ const style=document.createElement('style');style.textContent=`#tools .custom-select{position:relative;min-width:0;flex:1 1 180px}#tools .custom-select>.custom-trigger,#tools .custom-select>.custom-options{display:none!important}#tools select{position:static!important;opacity:1!important;pointer-events:auto!important;width:100%!important;height:auto!important;min-height:48px!important;padding:12px 16px!important;appearance:auto!important;-webkit-appearance:menulist!important;font-size:16px!important;color:#343633!important;background:#f4f4f1!important;border-radius:14px!important}#tools select option{color:#343633;background:white}@media(max-width:600px){#tools .custom-select{flex-basis:100%}}`;document.head.append(style);
+ for(const id of ['category','filter']){const el=$(id);el.removeAttribute('aria-hidden');el.removeAttribute('tabindex');el.onchange=el.oninput;}
+})();
+
