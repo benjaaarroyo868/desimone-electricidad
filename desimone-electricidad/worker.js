@@ -1,3 +1,4 @@
+
 import catalog from './catalog.json';
 
 const ids = new Set(catalog.map(p => p.id));
@@ -186,6 +187,39 @@ export default {
                 ]);
             }
 
+            // CORRECCIÓN DE CONTEO SIN HISTORIAL
+
+            else if (p === '/api/correction') {
+
+                if (!Number.isSafeInteger(b.delta) ||
+                    b.delta >= 0 ||
+                    Math.abs(b.delta) > 1000000)
+                    return json({
+                        error: 'Corrección inválida'
+                    }, 400);
+
+                const result = await db.prepare(
+                    `UPDATE stock
+                     SET qty = qty + ?
+                     WHERE id = ?
+                     AND qty IS NOT NULL
+                     AND qty + ? BETWEEN 0 AND 1000000`
+                ).bind(
+                    b.delta,
+                    b.id,
+                    b.delta
+                ).run();
+
+                if (!result.meta.changes)
+                    return json({
+                        error: 'Stock insuficiente o sin contar'
+                    }, 409);
+
+                return json({ ok: true });
+            }
+
+            // MOVIMIENTOS NORMALES DE STOCK
+
             else if (p === '/api/delta') {
                 if (!Number.isSafeInteger(b.delta) ||
                     b.delta === 0 ||
@@ -234,7 +268,8 @@ export default {
                                 error: 'Titular inexistente'
                             }, 400);
 
-                        if (reason === 'Venta consumidor final' || account?.type === 'Particular') {
+                        if (reason === 'Venta consumidor final' ||
+                            account?.type === 'Particular') {
                             truck = null;
                             truckType = null;
                         } else if (
