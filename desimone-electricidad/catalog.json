@@ -72401,5 +72401,2835 @@
     "description": "MERCEDES BENZ SPRINTER 516 CDI y 517 CDI (EJES DUALES CON BULONES 10 X 1.50) · 2 ejes · 2 manómetros",
     "equipment": "neumaticos",
     "page": 62
+  },
+  {
+    "id": "equipo-2480.A4835-7",
+    "code": "2480.A4835-7",
+    "name": "2480.A4835-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4836-0",
+    "code": "2480.A4836-0",
+    "name": "2480.A4836-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4686-7",
+    "code": "2480.A4686-7",
+    "name": "2480.A4686-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4687-0",
+    "code": "2480.A4687-0",
+    "name": "2480.A4687-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A5028-4",
+    "code": "2480.A5028-4",
+    "name": "2480.A5028-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4883-8",
+    "code": "2480.A4883-8",
+    "name": "2480.A4883-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4884-1",
+    "code": "2480.A4884-1",
+    "name": "2480.A4884-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4889-0",
+    "code": "2480.A4889-0",
+    "name": "2480.A4889-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4890-3",
+    "code": "2480.A4890-3",
+    "name": "2480.A4890-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4897-1",
+    "code": "2480.A4897-1",
+    "name": "2480.A4897-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4898-1",
+    "code": "2480.A4898-1",
+    "name": "2480.A4898-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4817-5",
+    "code": "2480.A4817-5",
+    "name": "2480.A4817-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4818-8",
+    "code": "2480.A4818-8",
+    "name": "2480.A4818-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A5120-1",
+    "code": "2480.A5120-1",
+    "name": "2480.A5120-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4688-0",
+    "code": "2480.A4688-0",
+    "name": "2480.A4688-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A4689-3",
+    "code": "2480.A4689-3",
+    "name": "2480.A4689-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A5109-4",
+    "code": "2480.A5109-4",
+    "name": "2480.A5109-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 10
+  },
+  {
+    "id": "equipo-2480.A5050-5",
+    "code": "2480.A5050-5",
+    "name": "2480.A5050-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A5039-1",
+    "code": "2480.A5039-1",
+    "name": "2480.A5039-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4885-1",
+    "code": "2480.A4885-1",
+    "name": "2480.A4885-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4886-4",
+    "code": "2480.A4886-4",
+    "name": "2480.A4886-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4891-6",
+    "code": "2480.A4891-6",
+    "name": "2480.A4891-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4892-9",
+    "code": "2480.A4892-9",
+    "name": "2480.A4892-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4899-4",
+    "code": "2480.A4899-4",
+    "name": "2480.A4899-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4692-2",
+    "code": "2480.A4692-2",
+    "name": "2480.A4692-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA METALICA Ø 210 MM (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4765-1",
+    "code": "2480.A4765-1",
+    "name": "2480.A4765-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4766-4",
+    "code": "2480.A4766-4",
+    "name": "2480.A4766-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4769-0",
+    "code": "2480.A4769-0",
+    "name": "2480.A4769-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4770-3",
+    "code": "2480.A4770-3",
+    "name": "2480.A4770-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4690-6",
+    "code": "2480.A4690-6",
+    "name": "2480.A4690-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4691-9",
+    "code": "2480.A4691-9",
+    "name": "2480.A4691-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4887-7",
+    "code": "2480.A4887-7",
+    "name": "2480.A4887-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4888-0",
+    "code": "2480.A4888-0",
+    "name": "2480.A4888-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4893-2",
+    "code": "2480.A4893-2",
+    "name": "2480.A4893-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 11
+  },
+  {
+    "id": "equipo-2480.A4894-2",
+    "code": "2480.A4894-2",
+    "name": "2480.A4894-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A4693-2",
+    "code": "2480.A4693-2",
+    "name": "2480.A4693-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A4694-5",
+    "code": "2480.A4694-5",
+    "name": "2480.A4694-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A4761-2",
+    "code": "2480.A4761-2",
+    "name": "2480.A4761-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A4762-5",
+    "code": "2480.A4762-5",
+    "name": "2480.A4762-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A5037-5",
+    "code": "2480.A5037-5",
+    "name": "2480.A5037-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A5118-5",
+    "code": "2480.A5118-5",
+    "name": "2480.A5118-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4\" X 8 (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A5029-7",
+    "code": "2480.A5029-7",
+    "name": "2480.A5029-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A4684-1",
+    "code": "2480.A4684-1",
+    "name": "2480.A4684-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A4685-4",
+    "code": "2480.A4685-4",
+    "name": "2480.A4685-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A5021-9",
+    "code": "2480.A5021-9",
+    "name": "2480.A5021-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A5033-6",
+    "code": "2480.A5033-6",
+    "name": "2480.A5033-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A4983-0",
+    "code": "2480.A4983-0",
+    "name": "2480.A4983-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A4791-1",
+    "code": "2480.A4791-1",
+    "name": "2480.A4791-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A4792-4",
+    "code": "2480.A4792-4",
+    "name": "2480.A4792-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A5015-4",
+    "code": "2480.A5015-4",
+    "name": "2480.A5015-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A5011-5",
+    "code": "2480.A5011-5",
+    "name": "2480.A5011-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (55-63 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 12
+  },
+  {
+    "id": "equipo-2480.A5062-2",
+    "code": "2480.A5062-2",
+    "name": "2480.A5062-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (55-63 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 13
+  },
+  {
+    "id": "equipo-2480.A4795-0",
+    "code": "2480.A4795-0",
+    "name": "2480.A4795-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 13
+  },
+  {
+    "id": "equipo-2480.A4796-3",
+    "code": "2480.A4796-3",
+    "name": "2480.A4796-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 13
+  },
+  {
+    "id": "equipo-2480.A5019-3",
+    "code": "2480.A5019-3",
+    "name": "2480.A5019-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 13
+  },
+  {
+    "id": "equipo-2480.A4895-5",
+    "code": "2480.A4895-5",
+    "name": "2480.A4895-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 13
+  },
+  {
+    "id": "equipo-2480.A4896-8",
+    "code": "2480.A4896-8",
+    "name": "2480.A4896-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 13
+  },
+  {
+    "id": "equipo-2480.A5020-6",
+    "code": "2480.A5020-6",
+    "name": "2480.A5020-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Acoplado · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 13
+  },
+  {
+    "id": "equipo-2475.A4839-2",
+    "code": "2475.A4839-2",
+    "name": "2475.A4839-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2480.A4839-6",
+    "code": "2480.A4839-6",
+    "name": "2480.A4839-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2475.A4840-2",
+    "code": "2475.A4840-2",
+    "name": "2475.A4840-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2480.A4840-9",
+    "code": "2480.A4840-9",
+    "name": "2480.A4840-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2475.A4841-5",
+    "code": "2475.A4841-5",
+    "name": "2475.A4841-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2480.A4841-2",
+    "code": "2480.A4841-2",
+    "name": "2480.A4841-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2475.A4842-8",
+    "code": "2475.A4842-8",
+    "name": "2475.A4842-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2480.A4842-2",
+    "code": "2480.A4842-2",
+    "name": "2480.A4842-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2475.A4843-1",
+    "code": "2475.A4843-1",
+    "name": "2475.A4843-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2480.A4843-5",
+    "code": "2480.A4843-5",
+    "name": "2480.A4843-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2475.A4844-1",
+    "code": "2475.A4844-1",
+    "name": "2475.A4844-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2480.A4844-8",
+    "code": "2480.A4844-8",
+    "name": "2480.A4844-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2475.A4870-1",
+    "code": "2475.A4870-1",
+    "name": "2475.A4870-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2480.A4870-8",
+    "code": "2480.A4870-8",
+    "name": "2480.A4870-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2475.A4923-8",
+    "code": "2475.A4923-8",
+    "name": "2475.A4923-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2480.A4923-2",
+    "code": "2480.A4923-2",
+    "name": "2480.A4923-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2475.A4858-4",
+    "code": "2475.A4858-4",
+    "name": "2475.A4858-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2480.A4858-1",
+    "code": "2480.A4858-1",
+    "name": "2480.A4858-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2475.A4852-2",
+    "code": "2475.A4852-2",
+    "name": "2475.A4852-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 15
+  },
+  {
+    "id": "equipo-2480.A4852-6",
+    "code": "2480.A4852-6",
+    "name": "2480.A4852-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2475.A4965-4",
+    "code": "2475.A4965-4",
+    "name": "2475.A4965-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2480.A4965-1",
+    "code": "2480.A4965-1",
+    "name": "2480.A4965-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2475.A4697-7",
+    "code": "2475.A4697-7",
+    "name": "2475.A4697-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2480.A4697-1",
+    "code": "2480.A4697-1",
+    "name": "2480.A4697-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2475.A4851-9",
+    "code": "2475.A4851-9",
+    "name": "2475.A4851-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2480.A4851-3",
+    "code": "2480.A4851-3",
+    "name": "2480.A4851-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2475.A4698-0",
+    "code": "2475.A4698-0",
+    "name": "2475.A4698-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2480.A4698-4",
+    "code": "2480.A4698-4",
+    "name": "2480.A4698-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2475.A4699-0",
+    "code": "2475.A4699-0",
+    "name": "2475.A4699-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2480.A4699-7",
+    "code": "2480.A4699-7",
+    "name": "2480.A4699-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2475.A4913-4",
+    "code": "2475.A4913-4",
+    "name": "2475.A4913-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2480.A4913-1",
+    "code": "2480.A4913-1",
+    "name": "2480.A4913-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2475.A4914-7",
+    "code": "2475.A4914-7",
+    "name": "2475.A4914-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2480.A4914-1",
+    "code": "2480.A4914-1",
+    "name": "2480.A4914-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA Ø 178 MM 4 y 5 BULONES RANDON (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2475.A4749-1",
+    "code": "2475.A4749-1",
+    "name": "2475.A4749-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2480.A4749-5",
+    "code": "2480.A4749-5",
+    "name": "2480.A4749-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2475.A4750-1",
+    "code": "2475.A4750-1",
+    "name": "2475.A4750-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 16
+  },
+  {
+    "id": "equipo-2480.A4750-8",
+    "code": "2480.A4750-8",
+    "name": "2480.A4750-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2475.A4751-4",
+    "code": "2475.A4751-4",
+    "name": "2475.A4751-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2480.A4751-1",
+    "code": "2480.A4751-1",
+    "name": "2480.A4751-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2475.A4752-7",
+    "code": "2475.A4752-7",
+    "name": "2475.A4752-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2480.A4752-1",
+    "code": "2480.A4752-1",
+    "name": "2480.A4752-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2475.A4753-0",
+    "code": "2475.A4753-0",
+    "name": "2475.A4753-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2480.A4753-4",
+    "code": "2480.A4753-4",
+    "name": "2480.A4753-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2475.A4754-0",
+    "code": "2475.A4754-0",
+    "name": "2475.A4754-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2480.A4754-7",
+    "code": "2480.A4754-7",
+    "name": "2480.A4754-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2475.A4785-2",
+    "code": "2475.A4785-2",
+    "name": "2475.A4785-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2480.A4785-9",
+    "code": "2480.A4785-9",
+    "name": "2480.A4785-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2475.A4786-5",
+    "code": "2475.A4786-5",
+    "name": "2475.A4786-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2480.A4786-2",
+    "code": "2480.A4786-2",
+    "name": "2480.A4786-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2475.A4787-8",
+    "code": "2475.A4787-8",
+    "name": "2475.A4787-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2480.A4787-2",
+    "code": "2480.A4787-2",
+    "name": "2480.A4787-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2475.A4788-1",
+    "code": "2475.A4788-1",
+    "name": "2475.A4788-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2480.A4788-5",
+    "code": "2480.A4788-5",
+    "name": "2480.A4788-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2475.A4789-1",
+    "code": "2475.A4789-1",
+    "name": "2475.A4789-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2480.A4789-8",
+    "code": "2480.A4789-8",
+    "name": "2480.A4789-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 17
+  },
+  {
+    "id": "equipo-2475.A4790-4",
+    "code": "2475.A4790-4",
+    "name": "2475.A4790-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2480.A4790-1",
+    "code": "2480.A4790-1",
+    "name": "2480.A4790-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2475.A4799-5",
+    "code": "2475.A4799-5",
+    "name": "2475.A4799-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2480.A4799-2",
+    "code": "2480.A4799-2",
+    "name": "2480.A4799-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2475.A4800-2",
+    "code": "2475.A4800-2",
+    "name": "2475.A4800-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2480.A4800-6",
+    "code": "2480.A4800-6",
+    "name": "2480.A4800-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2475.A4801-2",
+    "code": "2475.A4801-2",
+    "name": "2475.A4801-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2480.A4801-9",
+    "code": "2480.A4801-9",
+    "name": "2480.A4801-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2475.A4802-5",
+    "code": "2475.A4802-5",
+    "name": "2475.A4802-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2480.A4802-2",
+    "code": "2480.A4802-2",
+    "name": "2480.A4802-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2475.A4803-8",
+    "code": "2475.A4803-8",
+    "name": "2475.A4803-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2480.A4803-2",
+    "code": "2480.A4803-2",
+    "name": "2480.A4803-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2475.A4804-1",
+    "code": "2475.A4804-1",
+    "name": "2475.A4804-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2480.A4804-5",
+    "code": "2480.A4804-5",
+    "name": "2480.A4804-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2480.A5122-4",
+    "code": "2480.A5122-4",
+    "name": "2480.A5122-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2475.A4908-2",
+    "code": "2475.A4908-2",
+    "name": "2475.A4908-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2480.A4908-9",
+    "code": "2480.A4908-9",
+    "name": "2480.A4908-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2475.A4909-5",
+    "code": "2475.A4909-5",
+    "name": "2475.A4909-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2480.A4909-2",
+    "code": "2480.A4909-2",
+    "name": "2480.A4909-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 18
+  },
+  {
+    "id": "equipo-2475.A4805-1",
+    "code": "2475.A4805-1",
+    "name": "2475.A4805-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2480.A4805-8",
+    "code": "2480.A4805-8",
+    "name": "2480.A4805-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2475.A4806-4",
+    "code": "2475.A4806-4",
+    "name": "2475.A4806-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2480.A4806-1",
+    "code": "2480.A4806-1",
+    "name": "2480.A4806-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2475.A4807-7",
+    "code": "2475.A4807-7",
+    "name": "2475.A4807-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2480.A4807-1",
+    "code": "2480.A4807-1",
+    "name": "2480.A4807-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2475.A4808-0",
+    "code": "2475.A4808-0",
+    "name": "2475.A4808-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2480.A4808-4",
+    "code": "2480.A4808-4",
+    "name": "2480.A4808-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2475.A4809-0",
+    "code": "2475.A4809-0",
+    "name": "2475.A4809-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2480.A4809-7",
+    "code": "2480.A4809-7",
+    "name": "2480.A4809-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2475.A4810-3",
+    "code": "2475.A4810-3",
+    "name": "2475.A4810-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2480.A4810-0",
+    "code": "2480.A4810-0",
+    "name": "2480.A4810-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2475.A4811-6",
+    "code": "2475.A4811-6",
+    "name": "2475.A4811-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2480.A4811-0",
+    "code": "2480.A4811-0",
+    "name": "2480.A4811-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2475.A4812-9",
+    "code": "2475.A4812-9",
+    "name": "2475.A4812-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2480.A4812-3",
+    "code": "2480.A4812-3",
+    "name": "2480.A4812-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2475.A4813-2",
+    "code": "2475.A4813-2",
+    "name": "2475.A4813-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2480.A4813-6",
+    "code": "2480.A4813-6",
+    "name": "2480.A4813-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 19
+  },
+  {
+    "id": "equipo-2475.A4814-2",
+    "code": "2475.A4814-2",
+    "name": "2475.A4814-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2480.A4814-9",
+    "code": "2480.A4814-9",
+    "name": "2480.A4814-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2475.A4815-5",
+    "code": "2475.A4815-5",
+    "name": "2475.A4815-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2480.A4815-2",
+    "code": "2480.A4815-2",
+    "name": "2480.A4815-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2475.A4816-8",
+    "code": "2475.A4816-8",
+    "name": "2475.A4816-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2480.A4816-2",
+    "code": "2480.A4816-2",
+    "name": "2480.A4816-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2475.A4910-8",
+    "code": "2475.A4910-8",
+    "name": "2475.A4910-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2480.A4910-2",
+    "code": "2480.A4910-2",
+    "name": "2480.A4910-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2475.A4915-0",
+    "code": "2475.A4915-0",
+    "name": "2475.A4915-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2480.A4915-4",
+    "code": "2480.A4915-4",
+    "name": "2480.A4915-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA METALICA Ø 210 MM (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2475.A4737-1",
+    "code": "2475.A4737-1",
+    "name": "2475.A4737-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2480.A4737-8",
+    "code": "2480.A4737-8",
+    "name": "2480.A4737-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2475.A4738-4",
+    "code": "2475.A4738-4",
+    "name": "2475.A4738-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2480.A4738-1",
+    "code": "2480.A4738-1",
+    "name": "2480.A4738-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2475.A4739-7",
+    "code": "2475.A4739-7",
+    "name": "2475.A4739-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2480.A4739-1",
+    "code": "2480.A4739-1",
+    "name": "2480.A4739-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2475.A4740-0",
+    "code": "2475.A4740-0",
+    "name": "2475.A4740-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2480.A4740-4",
+    "code": "2480.A4740-4",
+    "name": "2480.A4740-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2475.A4741-0",
+    "code": "2475.A4741-0",
+    "name": "2475.A4741-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 20
+  },
+  {
+    "id": "equipo-2480.A4741-7",
+    "code": "2480.A4741-7",
+    "name": "2480.A4741-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2475.A4742-3",
+    "code": "2475.A4742-3",
+    "name": "2475.A4742-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2480.A4742-0",
+    "code": "2480.A4742-0",
+    "name": "2480.A4742-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA A PRESION Ø 155 MM · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2475.A4743-6",
+    "code": "2475.A4743-6",
+    "name": "2475.A4743-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2480.A4743-0",
+    "code": "2480.A4743-0",
+    "name": "2480.A4743-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2475.A4744-9",
+    "code": "2475.A4744-9",
+    "name": "2475.A4744-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2480.A4744-3",
+    "code": "2480.A4744-3",
+    "name": "2480.A4744-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2475.A4745-2",
+    "code": "2475.A4745-2",
+    "name": "2475.A4745-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2480.A4745-6",
+    "code": "2480.A4745-6",
+    "name": "2480.A4745-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2475.A4746-2",
+    "code": "2475.A4746-2",
+    "name": "2475.A4746-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2480.A4746-9",
+    "code": "2480.A4746-9",
+    "name": "2480.A4746-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2475.A4747-5",
+    "code": "2475.A4747-5",
+    "name": "2475.A4747-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2480.A4747-2",
+    "code": "2480.A4747-2",
+    "name": "2480.A4747-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2475.A4748-8",
+    "code": "2475.A4748-8",
+    "name": "2475.A4748-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2480.A4748-2",
+    "code": "2480.A4748-2",
+    "name": "2480.A4748-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2475.A4900-4",
+    "code": "2475.A4900-4",
+    "name": "2475.A4900-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2480.A4900-1",
+    "code": "2480.A4900-1",
+    "name": "2480.A4900-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2475.A4901-7",
+    "code": "2475.A4901-7",
+    "name": "2475.A4901-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2480.A4901-1",
+    "code": "2480.A4901-1",
+    "name": "2480.A4901-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 21
+  },
+  {
+    "id": "equipo-2475.A4902-0",
+    "code": "2475.A4902-0",
+    "name": "2475.A4902-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2480.A4902-4",
+    "code": "2480.A4902-4",
+    "name": "2480.A4902-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2475.A4903-0",
+    "code": "2475.A4903-0",
+    "name": "2475.A4903-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2480.A4903-7",
+    "code": "2480.A4903-7",
+    "name": "2480.A4903-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2475.A5051-1",
+    "code": "2475.A5051-1",
+    "name": "2475.A5051-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2480.A5051-8",
+    "code": "2480.A5051-8",
+    "name": "2480.A5051-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2475.A5026-4",
+    "code": "2475.A5026-4",
+    "name": "2475.A5026-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2480.A5026-1",
+    "code": "2480.A5026-1",
+    "name": "2480.A5026-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2475.A4904-3",
+    "code": "2475.A4904-3",
+    "name": "2475.A4904-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2480.A4904-0",
+    "code": "2480.A4904-0",
+    "name": "2480.A4904-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2475.A4905-6",
+    "code": "2475.A4905-6",
+    "name": "2475.A4905-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2480.A4905-0",
+    "code": "2480.A4905-0",
+    "name": "2480.A4905-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2475.A4966-7",
+    "code": "2475.A4966-7",
+    "name": "2475.A4966-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2480.A4966-1",
+    "code": "2480.A4966-1",
+    "name": "2480.A4966-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2475.A4906-9",
+    "code": "2475.A4906-9",
+    "name": "2475.A4906-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2480.A4906-3",
+    "code": "2480.A4906-3",
+    "name": "2480.A4906-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2475.A4907-2",
+    "code": "2475.A4907-2",
+    "name": "2475.A4907-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2480.A4907-6",
+    "code": "2480.A4907-6",
+    "name": "2480.A4907-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 22
+  },
+  {
+    "id": "equipo-2475.A5123-0",
+    "code": "2475.A5123-0",
+    "name": "2475.A5123-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2480.A5123-7",
+    "code": "2480.A5123-7",
+    "name": "2480.A5123-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA PLASTICA O METALICA PARA APLICAR TAPA CIEGA CON VISOR · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2475.A4731-9",
+    "code": "2475.A4731-9",
+    "name": "2475.A4731-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2480.A4731-3",
+    "code": "2480.A4731-3",
+    "name": "2480.A4731-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2475.A4732-2",
+    "code": "2475.A4732-2",
+    "name": "2475.A4732-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2480.A4732-6",
+    "code": "2480.A4732-6",
+    "name": "2480.A4732-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2475.A4733-2",
+    "code": "2475.A4733-2",
+    "name": "2475.A4733-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2480.A4733-9",
+    "code": "2480.A4733-9",
+    "name": "2480.A4733-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2475.A4734-5",
+    "code": "2475.A4734-5",
+    "name": "2475.A4734-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2480.A4734-2",
+    "code": "2480.A4734-2",
+    "name": "2480.A4734-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2475.A4735-8",
+    "code": "2475.A4735-8",
+    "name": "2475.A4735-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2480.A4735-2",
+    "code": "2480.A4735-2",
+    "name": "2480.A4735-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2475.A4736-1",
+    "code": "2475.A4736-1",
+    "name": "2475.A4736-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2480.A4736-5",
+    "code": "2480.A4736-5",
+    "name": "2480.A4736-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 · Punta maciza",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2475.A4999-2",
+    "code": "2475.A4999-2",
+    "name": "2475.A4999-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (28-33 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2480.A4999-9",
+    "code": "2480.A4999-9",
+    "name": "2480.A4999-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (28-33 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2475.A4997-9",
+    "code": "2475.A4997-9",
+    "name": "2475.A4997-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2480.A4997-3",
+    "code": "2480.A4997-3",
+    "name": "2480.A4997-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 23
+  },
+  {
+    "id": "equipo-2475.A4960-2",
+    "code": "2475.A4960-2",
+    "name": "2475.A4960-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2480.A4960-9",
+    "code": "2480.A4960-9",
+    "name": "2480.A4960-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (30-36 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2475.A4925-1",
+    "code": "2475.A4925-1",
+    "name": "2475.A4925-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2480.A4925-8",
+    "code": "2480.A4925-8",
+    "name": "2480.A4925-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2475.A4869-1",
+    "code": "2475.A4869-1",
+    "name": "2475.A4869-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2480.A4869-5",
+    "code": "2480.A4869-5",
+    "name": "2480.A4869-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (36-43 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2475.A4695-1",
+    "code": "2475.A4695-1",
+    "name": "2475.A4695-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2480.A4695-8",
+    "code": "2480.A4695-8",
+    "name": "2480.A4695-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2475.A4682-1",
+    "code": "2475.A4682-1",
+    "name": "2475.A4682-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2480.A4682-8",
+    "code": "2480.A4682-8",
+    "name": "2480.A4682-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2475.A4696-4",
+    "code": "2475.A4696-4",
+    "name": "2475.A4696-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2480.A4696-1",
+    "code": "2480.A4696-1",
+    "name": "2480.A4696-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2475.A4683-4",
+    "code": "2475.A4683-4",
+    "name": "2475.A4683-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2480.A4683-1",
+    "code": "2480.A4683-1",
+    "name": "2480.A4683-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (43-50 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2475.A4951-1",
+    "code": "2475.A4951-1",
+    "name": "2475.A4951-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2480.A4951-8",
+    "code": "2480.A4951-8",
+    "name": "2480.A4951-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2475.A4949-8",
+    "code": "2475.A4949-8",
+    "name": "2475.A4949-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2480.A4949-2",
+    "code": "2480.A4949-2",
+    "name": "2480.A4949-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 24
+  },
+  {
+    "id": "equipo-2475.A4948-5",
+    "code": "2475.A4948-5",
+    "name": "2475.A4948-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2480.A4948-2",
+    "code": "2480.A4948-2",
+    "name": "2480.A4948-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2475.A4945-9",
+    "code": "2475.A4945-9",
+    "name": "2475.A4945-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2480.A4945-3",
+    "code": "2480.A4945-3",
+    "name": "2480.A4945-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (46-54 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2475.A4773-5",
+    "code": "2475.A4773-5",
+    "name": "2475.A4773-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2480.A4773-2",
+    "code": "2480.A4773-2",
+    "name": "2480.A4773-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2475.A4774-8",
+    "code": "2475.A4774-8",
+    "name": "2475.A4774-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2480.A4774-2",
+    "code": "2480.A4774-2",
+    "name": "2480.A4774-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2475.A4775-1",
+    "code": "2475.A4775-1",
+    "name": "2475.A4775-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2480.A4775-5",
+    "code": "2480.A4775-5",
+    "name": "2480.A4775-5",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2475.A4776-1",
+    "code": "2475.A4776-1",
+    "name": "2475.A4776-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2480.A4776-8",
+    "code": "2480.A4776-8",
+    "name": "2480.A4776-8",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2475.A4777-4",
+    "code": "2475.A4777-4",
+    "name": "2475.A4777-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2480.A4777-1",
+    "code": "2480.A4777-1",
+    "name": "2480.A4777-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2475.A4778-7",
+    "code": "2475.A4778-7",
+    "name": "2475.A4778-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2480.A4778-1",
+    "code": "2480.A4778-1",
+    "name": "2480.A4778-1",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (50-57 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2475.A5139-9",
+    "code": "2475.A5139-9",
+    "name": "2475.A5139-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (55-63 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2480.A5139-3",
+    "code": "2480.A5139-3",
+    "name": "2480.A5139-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (55-63 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 25
+  },
+  {
+    "id": "equipo-2475.A4779-0",
+    "code": "2475.A4779-0",
+    "name": "2475.A4779-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2480.A4779-4",
+    "code": "2480.A4779-4",
+    "name": "2480.A4779-4",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2475.A4780-0",
+    "code": "2475.A4780-0",
+    "name": "2475.A4780-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2480.A4780-7",
+    "code": "2480.A4780-7",
+    "name": "2480.A4780-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2475.A4781-3",
+    "code": "2475.A4781-3",
+    "name": "2475.A4781-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2480.A4781-0",
+    "code": "2480.A4781-0",
+    "name": "2480.A4781-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2475.A4782-6",
+    "code": "2475.A4782-6",
+    "name": "2475.A4782-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2480.A4782-0",
+    "code": "2480.A4782-0",
+    "name": "2480.A4782-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2475.A4783-9",
+    "code": "2475.A4783-9",
+    "name": "2475.A4783-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2480.A4783-3",
+    "code": "2480.A4783-3",
+    "name": "2480.A4783-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2475.A4784-2",
+    "code": "2475.A4784-2",
+    "name": "2475.A4784-2",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2480.A4784-6",
+    "code": "2480.A4784-6",
+    "name": "2480.A4784-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (57-64 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2475.A4848-0",
+    "code": "2475.A4848-0",
+    "name": "2475.A4848-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2480.A4848-7",
+    "code": "2480.A4848-7",
+    "name": "2480.A4848-7",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2475.A4849-3",
+    "code": "2475.A4849-3",
+    "name": "2475.A4849-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2480.A4849-0",
+    "code": "2480.A4849-0",
+    "name": "2480.A4849-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2475.A4850-6",
+    "code": "2475.A4850-6",
+    "name": "2475.A4850-6",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2480.A4850-0",
+    "code": "2480.A4850-0",
+    "name": "2480.A4850-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 (64-71 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2475.A5126-9",
+    "code": "2475.A5126-9",
+    "name": "2475.A5126-9",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 EJE BOERO (Ø 2.75”-70 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 26
+  },
+  {
+    "id": "equipo-2480.A5126-3",
+    "code": "2480.A5126-3",
+    "name": "2480.A5126-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 EJE BOERO (Ø 2.75”-70 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 27
+  },
+  {
+    "id": "equipo-2475.A5043-3",
+    "code": "2475.A5043-3",
+    "name": "2475.A5043-3",
+    "category": "Vigía Neumáticos",
+    "section": "NM 247",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 EJE BOERO (Ø 2.75”-70 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 27
+  },
+  {
+    "id": "equipo-2480.A5043-0",
+    "code": "2480.A5043-0",
+    "name": "2480.A5043-0",
+    "category": "Vigía Neumáticos",
+    "section": "NM 248",
+    "description": "Semirremolque · Sistema interno · TAPA ROSCADA 6 1/4” X 8 EJE BOERO (Ø 2.75”-70 MM) · Punta hueca",
+    "equipment": "neumaticos",
+    "page": 27
   }
 ]
