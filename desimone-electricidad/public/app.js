@@ -1,4 +1,4 @@
-Diseño visual Desimone Electricidad
+//Diseño visual Desimone Electricidad
 (()=>{const style=document.createElement('style');style.textContent=`
 :root{--fondo:#e8e6de;--oscuro:#353936;--azul:#358fc4;--verde:#38816b;--texto:#353936}header{border:0;border-radius:24px;margin:16px auto 0;max-width:1392px;padding:24px;flex-wrap:wrap}header .logo{background:#f4d42b;color:#222}main{padding:20px}nav{background:white;border-radius:20px;padding:8px;gap:6px}nav button.active{background:#e4eff6;color:#246c98;box-shadow:none}nav button{min-height:52px}#stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}#stats button{border:0;border-radius:20px;padding:20px}#stats button strong{font-size:36px}#stats button:nth-child(1) strong{color:#38816b}#stats button:nth-child(2) strong{color:#a77b32}#stats button:nth-child(3) strong{color:#b95858}#stats button[data-a=equipmentmenu]{grid-column:1/-1;background:#358fc4;color:white;min-height:120px}#stats button[data-a=equipmentmenu] strong{color:white;font-size:42px}#stats button[data-a=equipmentmenu]::after{content:'Consultar equipos completos →';display:block;border-top:1px solid #ffffff66;margin-top:12px;padding-top:12px;font-size:13px}button[data-a=equipmentopen]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:170px;border:0;border-radius:24px;background:white}button[data-a=equipmentopen] strong{font-size:40px!important;color:#353936!important}button[data-a=equipmentopen]::before{content:'◈';display:grid;place-items:center;background:#eaf2f7;color:#358fc4;width:52px;height:52px;border-radius:14px;font-size:30px}.card{border:0;border-radius:24px;box-shadow:0 4px 16px #3539360b}.stocktotal{background:#f0f4f5;border:0;border-radius:16px}.primary{background:#e4eff6;color:#246c98;border:0}.tools input,.custom-trigger{border-radius:14px;min-height:48px}.grid{gap:16px}.grid.equipment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}button[data-a=categoryopen]{border-radius:20px} @media(max-width:600px){header{margin:8px;padding:16px}main{padding:12px}#stats button{padding:12px;font-size:12px}#stats button strong{font-size:28px}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}nav button{font-size:12px;padding:6px}}
 
@@ -330,3 +330,87 @@ html body .compact-categories button.compact-category:hover,html body .compact-c
 .catalog-heading{margin:24px 0 12px}.catalog-heading small{font-size:11px;letter-spacing:1px;color:#454743}.catalog-heading h3{margin:4px 0;font-size:21px}
 @media(max-width:480px){html body .grid.compact-categories{grid-template-columns:1fr!important}}
 `;document.head.append(st)})();
+// Diseño compacto de productos
+(() => {
+    const style = document.createElement('style');
+
+    style.textContent = `
+        .grid:has(> article.card) {
+            display: grid !important;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        article.card {
+            background: #62645f !important;
+            border-radius: 18px !important;
+            padding: 14px !important;
+            color: white !important;
+            transition: all .2s ease;
+        }
+
+        article.card:hover {
+            background: white !important;
+            color: #343633 !important;
+        }
+
+        article.card h3 {
+            color: inherit !important;
+            font-size: 15px;
+        }
+
+        article.card .producthead {
+            display: flex;
+            flex-direction: column;
+        }
+
+        article.card .photobox {
+            width: 100% !important;
+        }
+
+        article.card img {
+            width: 100%;
+            height: 130px;
+            object-fit: contain;
+            border-radius: 12px;
+        }
+
+        article.card .amount {
+            background: #343633 !important;
+            color: white !important;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        article.card .green {
+            background: #358fc4 !important;
+            color: white !important;
+        }
+
+        article.card .red {
+            background: #a83c3c !important;
+            color: white !important;
+        }
+
+        @media(max-width: 1100px) {
+            .grid:has(> article.card) {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media(max-width: 800px) {
+            .grid:has(> article.card) {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media(max-width: 450px) {
+            .grid:has(> article.card) {
+                grid-template-columns: 1fr;
+            }
+        }
+    `;
+
+    document.head.appendChild(style);
+})();
+
