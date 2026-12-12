@@ -414,3 +414,576 @@ html body .compact-categories button.compact-category:hover,html body .compact-c
     document.head.appendChild(style);
 })();
 
+// NUEVO DISEÑO DE INVENTARIO VIGÍA
+;(() => {
+    let vista = 'tarjetas';
+
+    const estilo = document.createElement('style');
+
+    estilo.textContent = `
+        .vigia-layout {
+            display: grid;
+            grid-template-columns: 240px minmax(0, 1fr);
+            gap: 12px;
+            align-items: start;
+        }
+
+        .vigia-sidebar,
+        .vigia-panel {
+            background: #303230;
+            color: white;
+            padding: 14px;
+            border-radius: 20px;
+            min-width: 0;
+        }
+
+        .vigia-sidebar h2 {
+            font-size: 21px;
+            color: white;
+            margin: 8px 0 20px;
+        }
+
+        .vigia-sidebar button {
+            display: flex !important;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+            padding: 13px 10px !important;
+            background: transparent !important;
+            color: white !important;
+            border: 0 !important;
+            border-bottom: 1px solid #ffffff20 !important;
+            border-radius: 9px !important;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        .vigia-sidebar button.active {
+            background: #008cdb !important;
+        }
+
+        .vigia-sidebar button:hover {
+            background: white !important;
+            color: #303230 !important;
+        }
+
+        .vigia-sidebar svg {
+            flex-shrink: 0;
+        }
+
+        .vigia-count {
+            margin-left: auto;
+            background: #ffffff20;
+            padding: 3px 7px;
+            border-radius: 9px;
+        }
+
+        .vigia-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+
+        .vigia-toolbar h2 {
+            color: white !important;
+            margin: 0;
+        }
+
+        .vigia-toolbar input {
+            flex: 1;
+            min-width: 150px;
+            background: #494b49 !important;
+            color: white !important;
+            border: 1px solid #aaa !important;
+            border-radius: 25px !important;
+            padding: 12px !important;
+        }
+
+        .vigia-toolbar input::placeholder {
+            color: #ddd;
+        }
+
+        .vigia-switch {
+            display: flex;
+            gap: 4px;
+        }
+
+        .vigia-switch button {
+            background: #454745 !important;
+            color: white !important;
+            padding: 10px !important;
+            border-radius: 10px !important;
+        }
+
+        .vigia-switch button.active {
+            background: #008cdb !important;
+        }
+
+        .vigia-products {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .vigia-product {
+            display: flex !important;
+            flex-direction: column;
+            min-width: 0;
+            background: #494b49 !important;
+            color: white !important;
+            border: 1px solid #777;
+            border-radius: 17px !important;
+            padding: 8px !important;
+            margin: 0 !important;
+            gap: 7px;
+            transition: background .2s, transform .2s;
+        }
+
+        .vigia-product:hover {
+            background: white !important;
+            color: #303230 !important;
+            transform: translateY(-2px);
+        }
+
+        .vigia-product .photo {
+            width: 100% !important;
+            height: 125px !important;
+            background: #f5f5f5 !important;
+            border-radius: 12px !important;
+            overflow: hidden;
+            color: #555;
+        }
+
+        .vigia-product .photo img {
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: contain !important;
+        }
+
+        .vigia-product h3 {
+            color: inherit !important;
+            font-size: 14px !important;
+            line-height: 1.4;
+            margin: 4px 0 !important;
+            overflow-wrap: anywhere;
+        }
+
+        .vigia-photo-button {
+            width: 100%;
+            font-size: 11px !important;
+            padding: 5px !important;
+        }
+
+        .vigia-controls {
+            margin-top: auto;
+        }
+
+        .vigia-stock-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 5px;
+            margin: 5px 0;
+        }
+
+        .vigia-stock {
+            background: #b9e8ad;
+            color: #173c20;
+            padding: 7px 10px;
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .vigia-stock.bajo {
+            background: #ffb52b;
+            color: #513500;
+        }
+
+        .vigia-stock.agotado {
+            background: #edaaaa;
+            color: #7a2020;
+        }
+
+        .vigia-stock.sincontar {
+            background: #ddd;
+            color: #444;
+        }
+
+        .vigia-quantity {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            margin: 8px 0;
+        }
+
+        .vigia-quantity .amount {
+            width: 50px !important;
+            min-width: 0 !important;
+            text-align: center;
+            background: #343633 !important;
+            color: white !important;
+            border-radius: 8px;
+            padding: 6px !important;
+        }
+
+        .vigia-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5px;
+        }
+
+        .vigia-actions button {
+            font-size: 11px !important;
+            padding: 10px 4px !important;
+            border-radius: 10px !important;
+            white-space: normal;
+            min-width: 0;
+        }
+
+        .vigia-actions .green {
+            background: #008cdb !important;
+            color: white !important;
+        }
+
+        .vigia-actions .red {
+            background: #ce3038 !important;
+            color: white !important;
+        }
+
+        .vigia-products.lista {
+            grid-template-columns: 1fr;
+        }
+
+        .vigia-products.lista .vigia-product {
+            display: grid !important;
+            grid-template-columns: 110px minmax(0, 1fr) 220px;
+            align-items: center;
+        }
+
+        @media(max-width: 1200px) {
+            .vigia-products:not(.lista) {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+
+            .vigia-layout {
+                grid-template-columns: 190px minmax(0, 1fr);
+            }
+        }
+
+        @media(max-width: 900px) {
+            .vigia-products:not(.lista) {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media(max-width: 600px) {
+            .vigia-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .vigia-sidebar {
+                display: flex;
+                overflow-x: auto;
+                gap: 5px;
+            }
+
+            .vigia-sidebar h2 {
+                display: none;
+            }
+
+            .vigia-sidebar button {
+                width: auto;
+                white-space: nowrap;
+            }
+
+            .vigia-products.lista .vigia-product {
+                grid-template-columns: 80px 1fr;
+            }
+
+            .vigia-products.lista .vigia-controls {
+                grid-column: 1 / -1;
+            }
+        }
+    `;
+
+    document.head.appendChild(estilo);
+
+    const renderOriginal = render;
+
+    render = async function () {
+
+        if (tab !== 'Inventario' || equipmentMenu) {
+            return renderOriginal();
+        }
+
+        await renderOriginal();
+
+        if (!data) return;
+
+        const catalogo = displayCatalog();
+        const categoria = $('category').value;
+        const filtro = $('filter').value;
+        const busqueda = normalizarBusqueda(
+            $('search').value
+        );
+
+        const productos = catalogo.filter(p => {
+
+            const cantidad = stock(p.id).qty;
+
+            const coincide = normalizarBusqueda(
+                `${p.name} ${p.code} ${p.section || ''} ${p.description || ''}`
+            ).includes(busqueda);
+
+            const estado =
+                filtro === 'Todos' ||
+                filtro === 'Con stock' && cantidad > 0 ||
+                filtro === 'Stock bajo' && low(p) ||
+                filtro === 'Agotados' && cantidad === 0 ||
+                filtro === 'Sin contar' && cantidad == null;
+
+            return coincide &&
+                estado &&
+                (!categoria || p.category === categoria);
+        });
+
+        page = Math.max(
+            0,
+            Math.min(
+                page,
+                Math.ceil(productos.length / 24) - 1
+            )
+        );
+
+        const menu = categories().map(c => `
+            <button
+                data-vigia-category="${esc(c)}"
+                class="${categoria === c ? 'active' : ''}">
+                ${categoryIcon(c)}
+                <span>${esc(categoryLabel(c))}</span>
+                <span class="vigia-count">
+                    ${catalogo.filter(p => p.category === c).length}
+                </span>
+            </button>
+        `).join('');
+
+        const tarjetas = productos
+            .slice(page * 24, page * 24 + 24)
+            .map(p => {
+
+                const n = stock(p.id).qty;
+
+                const estado =
+                    n == null ? 'sincontar' :
+                    n === 0 ? 'agotado' :
+                    n <= 2 ? 'bajo' : '';
+
+                return `
+                    <article class="card vigia-product">
+
+                        <div>
+                            ${photo(p)}
+
+                            ${btn(
+                                stock(p.id).photo || p.photo
+                                    ? 'Cambiar imagen'
+                                    : 'Agregar imagen',
+                                'photo',
+                                p.id,
+                                'vigia-photo-button'
+                            )}
+                        </div>
+
+                        <h3>${esc(p.name)}</h3>
+
+                        <div class="vigia-controls">
+
+                            <div class="vigia-stock-row">
+
+                                <span class="vigia-stock ${estado}">
+                                    Stock: ${n ?? 'Sin contar'}
+                                </span>
+
+                                ${btn(
+                                    cart(p.id) ? '✓' : '🛒',
+                                    'cart',
+                                    p.id,
+                                    '',
+                                    cart(p.id)
+                                )}
+
+                            </div>
+
+                            <div class="vigia-quantity">
+
+                                ${btn('−', 'dec')}
+
+                                <input
+                                    class="amount"
+                                    type="number"
+                                    min="0"
+                                    value="1"
+                                    aria-label="Cantidad">
+
+                                ${btn('+', 'inc')}
+
+                            </div>
+
+                            <div class="vigia-actions">
+
+                                ${btn(
+                                    '+ Agregar stock',
+                                    n == null ? 'set' : 'plus',
+                                    p.id,
+                                    'green'
+                                )}
+
+                                ${btn(
+                                    '− Quitar stock',
+                                    'minus',
+                                    p.id,
+                                    'red',
+                                    n == null || n === 0
+                                )}
+
+                            </div>
+
+                        </div>
+
+                    </article>
+                `;
+            }).join('');
+
+        $('content').innerHTML = `
+
+            <div class="vigia-layout">
+
+                <aside class="vigia-sidebar">
+
+                    <h2>▱ Categorías</h2>
+
+                    <button
+                        data-vigia-category=""
+                        class="${!categoria ? 'active' : ''}">
+
+                        Todos los productos
+
+                        <span class="vigia-count">
+                            ${catalogo.length}
+                        </span>
+
+                    </button>
+
+                    ${menu}
+
+                </aside>
+
+                <section class="vigia-panel">
+
+                    <div class="vigia-toolbar">
+
+                        <h2>Inventario</h2>
+
+                        <input
+                            id="vigia-search"
+                            placeholder="Buscar por código o nombre..."
+                            value="${esc($('search').value)}">
+
+                        <div class="vigia-switch">
+
+                            <button
+                                id="vigia-cards"
+                                class="${vista === 'tarjetas' ? 'active' : ''}">
+                                ▦ Tarjetas
+                            </button>
+
+                            <button
+                                id="vigia-list"
+                                class="${vista === 'lista' ? 'active' : ''}">
+                                ☰ Lista
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="vigia-products ${vista === 'lista' ? 'lista' : ''}">
+
+                        ${tarjetas || '<p>No se encontraron productos.</p>'}
+
+                    </div>
+
+                </section>
+
+            </div>
+        `;
+
+        $('pages').innerHTML =
+            btn('Anterior', 'prev', '', '', page === 0) +
+            ` Página ${page + 1} ` +
+            btn(
+                'Siguiente',
+                'next',
+                '',
+                '',
+                (page + 1) * 24 >= productos.length
+            );
+
+        document.querySelectorAll(
+            '[data-vigia-category]'
+        ).forEach(b => {
+
+            b.onclick = () => {
+
+                $('category').value =
+                    b.dataset.vigiaCategory;
+
+                $('filter').value = 'Todos';
+
+                folder = [];
+                page = 0;
+
+                render();
+            };
+        });
+
+        $('vigia-cards').onclick = () => {
+            vista = 'tarjetas';
+            render();
+        };
+
+        $('vigia-list').onclick = () => {
+            vista = 'lista';
+            render();
+        };
+
+        $('vigia-search').oninput = async e => {
+
+            const posicion = e.target.selectionStart;
+
+            $('search').value = e.target.value;
+
+            page = 0;
+
+            await render();
+
+            const campo = $('vigia-search');
+
+            if (campo) {
+                campo.focus();
+                campo.setSelectionRange(
+                    posicion,
+                    posicion
+                );
+            }
+        };
+    };
+
+    if (data) render();
+
+})();
