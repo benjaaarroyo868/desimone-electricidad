@@ -57,6 +57,26 @@ export default {
 
             const b = await req.json();
 
+            // Miguel: voz única de ElevenLabs. Activación explícita y límite global persistente.
+            if (p === '/api/miguel-voz') {
+                if (env.MIGUEL_VOICE_ENABLED !== 'true' || !env.ELEVENLABS_API_KEY)
+                    return json({ error: 'Voz aún no configurada' }, 503);
+                const text = typeof b.text === 'string' ? b.text.trim() : '';
+                if (!text || text.length > 480) return json({error:'Texto inválido'},400);
+                // El contador se reserva antes de llamar al proveedor. No se devuelve si falla.
+                // Máximo global de 10 000 caracteres por mes; no es autenticación.
+                const month = new Date().toISOString().slice(0,7);
+                await db.prepare('CREATE TABLE IF NOT EXISTS miguel_voice_usage (month TEXT PRIMARY KEY, chars INTEGER NOT NULL)').run();
+                const reservation = await db.prepare('INSERT INTO miguel_voice_usage(month,chars) VALUES (?,?) ON CONFLICT(month) DO UPDATE SET chars=chars+excluded.chars WHERE chars+excluded.chars<=10000').bind(month,text.length).run();
+                if (!reservation.meta.changes) return json({error:'Límite mensual de voz alcanzado'},429);
+                const audio = await fetch('https://api.elevenlabs.io/v1/text-to-speech/gBTPbHzRd0ZmV75Z5Zk4?output_format=mp3_44100_128', {
+                    method:'POST', headers:{'xi-api-key':env.ELEVENLABS_API_KEY,'Content-Type':'application/json','Accept':'audio/mpeg'},
+                    body:JSON.stringify({text,model_id:'eleven_multilingual_v2',voice_settings:{stability:0.45,similarity_boost:0.75}})
+                });
+                if (!audio.ok) return json({error:'Proveedor de voz no disponible'},502);
+                return new Response(audio.body,{headers:{'Content-Type':'audio/mpeg','Cache-Control':'no-store'}});
+            }
+
             if (p === '/api/order') {
                 if (!Array.isArray(b.items) ||
                     !b.items.length ||
@@ -187,39 +207,6 @@ export default {
                 ]);
             }
 
-            // CORRECCIÓN DE CONTEO SIN HISTORIAL
-
-            else if (p === '/api/correction') {
-
-                if (!Number.isSafeInteger(b.delta) ||
-                    b.delta >= 0 ||
-                    Math.abs(b.delta) > 1000000)
-                    return json({
-                        error: 'Corrección inválida'
-                    }, 400);
-
-                const result = await db.prepare(
-                    `UPDATE stock
-                     SET qty = qty + ?
-                     WHERE id = ?
-                     AND qty IS NOT NULL
-                     AND qty + ? BETWEEN 0 AND 1000000`
-                ).bind(
-                    b.delta,
-                    b.id,
-                    b.delta
-                ).run();
-
-                if (!result.meta.changes)
-                    return json({
-                        error: 'Stock insuficiente o sin contar'
-                    }, 409);
-
-                return json({ ok: true });
-            }
-
-            // MOVIMIENTOS NORMALES DE STOCK
-
             else if (p === '/api/delta') {
                 if (!Number.isSafeInteger(b.delta) ||
                     b.delta === 0 ||
@@ -268,8 +255,7 @@ export default {
                                 error: 'Titular inexistente'
                             }, 400);
 
-                        if (reason === 'Venta consumidor final' ||
-                            account?.type === 'Particular') {
+                        if (reason === 'Venta consumidor final' || account?.type === 'Particular') {
                             truck = null;
                             truckType = null;
                         } else if (
