@@ -1,7 +1,11 @@
-
 import catalog from './catalog.json';
 
 const ids = new Set(catalog.map(p => p.id));
+const byId = new Map(catalog.map(p => [p.id,p]));
+const isLegacyEquipment = p => ['CALIBRADOR DE NEUMATICOS','PROTECTOR DE MOTORES'].includes(p?.category) && /^EQUIPOS(?:\s*\/|$)/i.test(p.section||'');
+const isEquipment = p => ['Vigía Motor','Vigía Neumáticos'].includes(p?.category) || isLegacyEquipment(p);
+const isPneumatic = p => p?.category==='Vigía Neumáticos' || (p?.category==='CALIBRADOR DE NEUMATICOS' && isLegacyEquipment(p));
+const ensureEquipmentNotes = db => db.prepare("CREATE TABLE IF NOT EXISTS equipment_notes (id TEXT PRIMARY KEY, note TEXT NOT NULL DEFAULT '', variant TEXT NOT NULL DEFAULT '')").run();
 
 const json = (x, status = 200, headers = {}) =>
     Response.json(x, {
@@ -27,10 +31,12 @@ export default {
                 return json({ error: 'Origen inválido' }, 403);
 
             if (p === '/api/state' && req.method === 'GET') {
-                const [s, c, o] = await db.batch([
+                await ensureEquipmentNotes(db);
+                const [s, c, o, notes] = await db.batch([
                     db.prepare('SELECT * FROM stock'),
                     db.prepare('SELECT * FROM cart'),
-                    db.prepare('SELECT * FROM pending')
+                    db.prepare('SELECT * FROM pending'),
+                    db.prepare('SELECT id,note,variant FROM equipment_notes')
                 ]);
 
                 const [a, custom] = await db.batch([
@@ -43,7 +49,8 @@ export default {
                     accounts: a.results,
                     stock: s.results,
                     cart: c.results,
-                    pending: o.results
+                    pending: o.results,
+                    equipmentNotes: notes.results
                 });
             }
 
@@ -171,6 +178,22 @@ export default {
                 ).bind(id, code, name, category).run();
 
                 return json({ ok: true, id });
+            }
+
+            if (p === '/api/equipment-note') {
+                if (typeof b.id !== 'string' || typeof b.note !== 'string' || typeof b.variant !== 'string' || b.note.length > 2000 || !['','C','R','MIXTO'].includes(b.variant))
+                    return json({error:'Comentario o tipo inválido'},400);
+                const equipment = byId.get(b.id) || await db.prepare('SELECT id,code,category FROM products WHERE id=?').bind(b.id).first();
+                if (!isEquipment(equipment)) return json({error:'Equipo inválido'},400);
+                const fixed = isPneumatic(equipment) && /\d[RC](?=-\d+$|$)/i.test(String(equipment.code||'').trim());
+                if (b.variant && (!isPneumatic(equipment) || fixed))
+                    return json({error:'El tipo se determina por el código o no corresponde a este equipo'},400);
+                const note = b.note.trim();
+                const variant = b.variant;
+                await ensureEquipmentNotes(db);
+                if (!note && !variant) await db.prepare('DELETE FROM equipment_notes WHERE id=?').bind(b.id).run();
+                else await db.prepare('INSERT INTO equipment_notes(id,note,variant) VALUES (?,?,?) ON CONFLICT(id) DO UPDATE SET note=excluded.note,variant=excluded.variant').bind(b.id,note,variant).run();
+                return json({ok:true});
             }
 
             if (!ids.has(b.id) &&
